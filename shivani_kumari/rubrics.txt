@@ -1,0 +1,238 @@
+================================================================================
+                    RAGNAROK PROJECT - ONLINE GAMING WEBSITE
+                              EVALUATION RUBRICS
+================================================================================
+
+PROJECT NAME   : Ragnarok
+CATEGORY       : Web Development
+DOCUMENT TYPE  : Rubrics / Scoring Criteria
+VERSION        : 1.0
+DATE           : June 2026
+TOTAL MARKS    : 100 Points
+
+================================================================================
+SECTION 1 – DOCUMENTATION QUALITY                              (20 POINTS)
+================================================================================
+
+1.1 Overview Document (overview.txt)                           MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Clear project summary and problem statement │ 0–2      │
+    │ Defined target audience and goals           │ 0–1      │
+    │ Technology stack and success metrics listed │ 0–1      │
+    │ Professional formatting and readability     │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+1.2 Scope of Work (scope_of_work.txt)                          MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ All in-scope features clearly described     │ 0–2      │
+    │ Out-of-scope items explicitly stated        │ 0–1      │
+    │ Milestones and acceptance criteria included │ 0–1      │
+    │ Assumptions and dependencies documented     │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+1.3 Instructions File (instructions.md)                        MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Step-by-step implementation guidance clear  │ 0–2      │
+    │ File naming and folder structure specified  │ 0–1      │
+    │ Submission process correctly described      │ 0–1      │
+    │ Proper Markdown formatting used             │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+1.4 Rubrics File (rubrics.txt)                                 MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Covers all major evaluation areas           │ 0–2      │
+    │ Scoring breakdown is clear and fair         │ 0–1      │
+    │ Weighted correctly (total adds up to 100)   │ 0–1      │
+    │ Readable, well-structured formatting        │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+================================================================================
+SECTION 2 – ASSETS & VISUAL DESIGN                            (15 POINTS)
+================================================================================
+
+2.1 Assets Document (assets.pdf)                               MAX: 8 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Colour palette with hex codes provided      │ 0–2      │
+    │ Typography (font families, sizes) defined   │ 0–2      │
+    │ UI component references / wireframes        │ 0–2      │
+    │ Icon set and illustration style described   │ 0–1      │
+    │ File is correctly in PDF format             │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+2.2 Reference Image (reference_image.png)                      MAX: 7 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Image is in PNG format                      │ 0–2      │
+    │ Clearly shows UI/UX direction for platform  │ 0–2      │
+    │ High quality / sufficient resolution        │ 0–1      │
+    │ Reflects gaming website aesthetics          │ 0–1      │
+    │ Consistent with the assets document         │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+================================================================================
+SECTION 3 – FEATURE COMPLETENESS                              (30 POINTS)
+================================================================================
+
+3.1 Authentication & User Management                           MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Register, login, logout implemented         │ 0–2      │
+    │ OAuth integration (≥1 provider)             │ 0–1      │
+    │ Password reset and email verification       │ 0–1      │
+    │ 2FA implemented                             │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+3.2 Game Library & Discovery                                   MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Searchable game catalogue working           │ 0–2      │
+    │ Filters (genre, rating, platform) functional│ 0–1      │
+    │ Game detail pages with media               │ 0–1      │
+    │ Wishlist / add-to-library functional        │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+3.3 Player Profiles & Stats                                    MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Profile page with avatar and bio            │ 0–1      │
+    │ XP / level progression visible             │ 0–1      │
+    │ Badges and achievements displayed          │ 0–2      │
+    │ Game statistics shown accurately           │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+3.4 Matchmaking & Multiplayer                                  MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Lobby creation and browsing works           │ 0–2      │
+    │ Real-time session status (WebSocket)        │ 0–2      │
+    │ Post-match result recorded                  │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+3.5 Tournaments & Leaderboards                                 MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Tournament creation with format selection   │ 0–2      │
+    │ Bracket display and live update             │ 0–1      │
+    │ Leaderboard (global / game-specific)        │ 0–2      │
+    └─────────────────────────────────────────────┴──────────┘
+
+3.6 Store & Payments                                           MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Virtual currency balance displayed          │ 0–1      │
+    │ Item listings with cart functionality       │ 0–2      │
+    │ Checkout flow integrated (test mode)        │ 0–2      │
+    └─────────────────────────────────────────────┴──────────┘
+
+================================================================================
+SECTION 4 – TECHNICAL QUALITY                                 (20 POINTS)
+================================================================================
+
+4.1 Code Quality                                               MAX: 7 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Clean, readable, well-commented code        │ 0–2      │
+    │ Consistent naming conventions               │ 0–2      │
+    │ Modular component/service architecture      │ 0–2      │
+    │ No hardcoded credentials or secrets         │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+4.2 Performance                                                MAX: 6 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Lighthouse Performance score ≥ 85 (desktop) │ 0–3      │
+    │ Page load time < 2.5 seconds                │ 0–2      │
+    │ Assets optimised (images, fonts, bundles)   │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+4.3 Security                                                   MAX: 7 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Input validation and sanitisation           │ 0–2      │
+    │ JWT / session management implemented safely │ 0–2      │
+    │ HTTPS enforced, secure headers set          │ 0–2      │
+    │ SQL injection and XSS protections in place  │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+================================================================================
+SECTION 5 – UI/UX & ACCESSIBILITY                             (10 POINTS)
+================================================================================
+
+5.1 User Interface                                             MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Consistent design language throughout       │ 0–2      │
+    │ Gaming-appropriate aesthetic (theme/colour) │ 0–1      │
+    │ Responsive across mobile, tablet, desktop   │ 0–2      │
+    └─────────────────────────────────────────────┴──────────┘
+
+5.2 User Experience & Accessibility                            MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ Intuitive navigation and information arch.  │ 0–2      │
+    │ WCAG 2.1 AA compliance (≥ 95%)             │ 0–2      │
+    │ Error states and loading indicators present │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+================================================================================
+SECTION 6 – SUBMISSION COMPLIANCE                              (5 POINTS)
+================================================================================
+
+6.1 File & Repository Requirements                             MAX: 5 pts
+    ┌─────────────────────────────────────────────┬──────────┐
+    │ Criteria                                    │ Points   │
+    ├─────────────────────────────────────────────┼──────────┤
+    │ All 6 required files present                │ 0–2      │
+    │ File names match exactly (case-sensitive)   │ 0–1      │
+    │ File formats correct (PDF, PNG, MD, TXT)    │ 0–1      │
+    │ GitHub repository is Public                 │ 0–1      │
+    └─────────────────────────────────────────────┴──────────┘
+
+================================================================================
+SCORING SUMMARY
+================================================================================
+
+  Section 1 – Documentation Quality          :  /20
+  Section 2 – Assets & Visual Design         :  /15
+  Section 3 – Feature Completeness           :  /30
+  Section 4 – Technical Quality              :  /20
+  Section 5 – UI/UX & Accessibility          :  /10
+  Section 6 – Submission Compliance          :  /5
+  ─────────────────────────────────────────────────
+  TOTAL SCORE                                :  /100
+
+================================================================================
+GRADE BANDS
+================================================================================
+
+  90–100  │ DISTINCTION  │ Outstanding submission; all criteria exceeded
+  75–89   │ MERIT        │ Strong submission; most criteria well met
+  60–74   │ PASS         │ Satisfactory submission; core criteria met
+  40–59   │ NEEDS WORK   │ Partial submission; significant gaps present
+  0–39    │ INCOMPLETE   │ Missing major components; does not meet baseline
+
+================================================================================
+                         END OF RUBRICS DOCUMENT
+================================================================================

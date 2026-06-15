@@ -1,0 +1,161 @@
+================================================================================
+                    RAGNAROK PROJECT – ONLINE GAMING WEBSITE
+                            SCOPE OF WORK (SOW)
+================================================================================
+
+PROJECT NAME   : Ragnarok
+CATEGORY       : Web Development
+DOCUMENT TYPE  : Scope of Work
+VERSION        : 1.0
+DATE           : June 2026
+
+--------------------------------------------------------------------------------
+1. PURPOSE
+--------------------------------------------------------------------------------
+
+This Scope of Work defines the boundaries of the Fenrir Online Gaming Website
+project, detailing what is included, what is excluded, the deliverables
+expected, and the responsibilities of all parties involved.
+
+--------------------------------------------------------------------------------
+2. IN-SCOPE DELIVERABLES
+--------------------------------------------------------------------------------
+
+2.1 USER AUTHENTICATION & ACCOUNT MANAGEMENT
+    ✔ User registration via email/password and OAuth2 (Google, Discord, Steam)
+    ✔ Login, logout, password reset, and email verification flows
+    ✔ Two-Factor Authentication (2FA) using TOTP
+    ✔ User profile creation and editing (avatar, bio, gaming tags)
+    ✔ Account settings panel (privacy, notifications, linked accounts)
+    ✔ Parental control sub-system for minor accounts
+
+2.2 GAME LIBRARY & DISCOVERY
+    ✔ Searchable and filterable game catalogue (genre, platform, rating, tags)
+    ✔ Game detail pages (description, screenshots, trailers, reviews)
+    ✔ Personalised recommendation engine based on play history
+    ✔ Featured / trending / new release sections on the homepage
+    ✔ Wishlist and "Add to Library" functionality
+
+2.3 PLAYER PROFILES & STATISTICS
+    ✔ Public-facing player profile pages
+    ✔ XP and level progression system
+    ✔ Achievement badges and milestone rewards
+    ✔ Game-specific stats (wins, losses, K/D ratio, hours played)
+    ✔ Activity feed showing recent matches and achievements
+
+2.4 MULTIPLAYER & MATCHMAKING
+    ✔ Lobby creation and browsing (public / private / invite-only)
+    ✔ Skill-based matchmaking (SBMM) engine
+    ✔ Real-time session status with WebSocket integration
+    ✔ In-game voice/text chat interface (browser-based)
+    ✔ Post-match result summary and stat update
+
+2.5 TOURNAMENTS & LEADERBOARDS
+    ✔ Tournament creation tool (single elimination, double elimination,
+      round-robin formats)
+    ✔ Bracket visualisation and live update
+    ✔ Registration and check-in system for participants
+    ✔ Global and game-specific leaderboards (daily, weekly, all-time)
+    ✔ Prize pool display and winner announcement system
+
+2.6 SOCIAL FEATURES
+    ✔ Friends list with online/offline status
+    ✔ Clan / Guild system (creation, management, member roles)
+    ✔ Real-time direct messaging and group chat
+    ✔ Community forums (categories, threads, posts, upvotes, moderation)
+    ✔ Notifications (in-app bell + email digest) for social events
+
+2.7 IN-PLATFORM STORE
+    ✔ Virtual currency (Fenrir Coins) system – purchase and balance display
+    ✔ Digital item listings (skins, avatars, boosts, cosmetics)
+    ✔ Shopping cart and checkout flow
+    ✔ Payment gateway integration (Stripe / PayPal)
+    ✔ Purchase history and receipt management
+    ✔ Refund request workflow
+
+2.8 LIVE STREAMING & CONTENT
+    ✔ Embedded stream viewer (Twitch / YouTube integration)
+    ✔ Watch Party feature (synchronised viewing with friends)
+    ✔ Gaming news and blog section (CMS-driven)
+    ✔ Video highlight clips per match (auto-generated thumbnails)
+
+2.9 ADMIN PANEL
+    ✔ Dashboard with platform KPIs (DAU, revenue, active sessions)
+    ✔ User management (search, ban, suspend, role assignment)
+    ✔ Content moderation queue (reports, flagged posts, appeals)
+    ✔ Game catalogue management (add, edit, feature, remove titles)
+    ✔ Tournament and event management tools
+    ✔ Store inventory and pricing management
+
+2.10 TECHNICAL REQUIREMENTS
+    ✔ Fully responsive design (mobile, tablet, desktop)
+    ✔ WCAG 2.1 AA accessibility compliance
+    ✔ SEO-optimised pages with meta tags and structured data
+    ✔ Page load time < 2.5 seconds (Lighthouse score ≥ 85)
+    ✔ 99.9% uptime SLA with auto-scaling infrastructure
+    ✔ GDPR and COPPA compliance measures
+
+--------------------------------------------------------------------------------
+3. OUT-OF-SCOPE ITEMS
+--------------------------------------------------------------------------------
+
+    ✘ Native mobile applications (iOS / Android) – web-only in this phase
+    ✘ Game engine or game development – the platform hosts games, not builds them
+    ✘ Proprietary streaming infrastructure – embeds from existing platforms only
+    ✘ Blockchain or NFT integration
+    ✘ Third-party game studio partnerships (handled post-launch)
+    ✘ Physical merchandise store
+    ✘ AI-generated game content
+
+--------------------------------------------------------------------------------
+4. ASSUMPTIONS
+--------------------------------------------------------------------------------
+
+  A1. Game assets (icons, banners, trailers) are supplied by game publishers
+      or sourced from licensed APIs.
+  A2. Payment processing is handled via Stripe/PayPal SDKs; PCI-DSS
+      compliance is delegated to the payment provider.
+  A3. The client provides brand guidelines (logo, colour palette, typography)
+      before Phase 2 begins.
+  A4. Third-party API rate limits (Discord, Steam) are acceptable for the
+      expected user volume at launch.
+  A5. Legal review of Terms of Service and Privacy Policy is the client's
+      responsibility.
+
+--------------------------------------------------------------------------------
+5. DEPENDENCIES
+--------------------------------------------------------------------------------
+
+  D1. OAuth credentials from Google, Discord, and Steam developer portals
+  D2. Stripe / PayPal merchant account setup
+  D3. AWS account with S3, EC2 / ECS, and CloudFront access
+  D4. SMTP provider (SendGrid / AWS SES) for transactional emails
+  D5. Twitch and YouTube API keys for streaming embeds
+
+--------------------------------------------------------------------------------
+6. MILESTONES & DELIVERABLES SUMMARY
+--------------------------------------------------------------------------------
+
+  MILESTONE 1  │ Design System & Wireframes                │ Week 3
+  MILESTONE 2  │ Auth + Profile Module (working build)     │ Week 6
+  MILESTONE 3  │ Game Library + Store (working build)      │ Week 9
+  MILESTONE 4  │ Matchmaking + Tournament Engine           │ Week 13
+  MILESTONE 5  │ Social Features + Admin Panel             │ Week 15
+  MILESTONE 6  │ QA & Bug-Fix Cycle                        │ Week 18
+  MILESTONE 7  │ Beta Release (closed user group)          │ Week 19
+  MILESTONE 8  │ Public Launch + Post-Launch Support       │ Week 22
+
+--------------------------------------------------------------------------------
+7. ACCEPTANCE CRITERIA
+--------------------------------------------------------------------------------
+
+  ✔ All in-scope features pass functional QA testing
+  ✔ Platform achieves Lighthouse Performance score ≥ 85 on desktop
+  ✔ Zero critical (P0) bugs remaining at public launch
+  ✔ WCAG 2.1 AA audit passes with ≥ 95% compliance
+  ✔ Load testing confirms support for 10,000 concurrent users
+  ✔ Security penetration test completed with no high-severity findings
+
+================================================================================
+                        END OF SCOPE OF WORK DOCUMENT
+================================================================================

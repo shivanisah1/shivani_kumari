@@ -1,0 +1,134 @@
+================================================================================
+                    RAGNAROK PROJECT – ONLINE GAMING WEBSITE
+                              PRODUCT OVERVIEW
+================================================================================
+
+PROJECT NAME   : Ragnarok
+CATEGORY       : Web Development
+DOCUMENT TYPE  : Product Requirements Document (PRD) – Overview
+VERSION        : 1.0
+DATE           : June 2026
+
+--------------------------------------------------------------------------------
+1. PROJECT SUMMARY
+--------------------------------------------------------------------------------
+
+Fenrir is a fully-featured Online Gaming Website designed to deliver an
+immersive, community-driven gaming experience. The platform serves as a
+centralised hub where players can discover games, compete in tournaments,
+track performance statistics, engage with communities, and purchase in-game
+content – all within a single, cohesive web application.
+
+The name "Fenrir" draws from Norse mythology, evoking power, speed, and
+untamed competitive spirit – values that mirror the gaming community the
+platform aims to serve.
+
+--------------------------------------------------------------------------------
+2. PROBLEM STATEMENT
+--------------------------------------------------------------------------------
+
+The modern online gaming market is fragmented. Players must switch between
+multiple platforms to browse game libraries, find match-making, view
+leaderboards, participate in tournaments, and communicate with their gaming
+community. This fragmentation leads to poor user retention, disjointed
+experiences, and lost monetisation opportunities for game publishers.
+
+Fenrir solves this by consolidating all essential gaming activities into one
+responsive, fast, and visually compelling web platform.
+
+--------------------------------------------------------------------------------
+3. TARGET AUDIENCE
+--------------------------------------------------------------------------------
+
+Primary Users:
+  • Casual Gamers (ages 13–35) – players who enjoy browser-based and
+    downloadable games without deep competitive investment.
+  • Competitive Gamers (ages 16–30) – players who participate in ranked
+    matches, leaderboards, and esports tournaments.
+  • Game Enthusiasts & Streamers – users who follow gaming news, watch
+    live streams, and create gaming content.
+
+Secondary Users:
+  • Game Developers & Publishers – who list and promote their titles on
+    the platform.
+  • Tournament Organisers – who use the platform to host and manage events.
+  • Parents & Guardians – who need parental controls and safe-browsing tools.
+
+--------------------------------------------------------------------------------
+4. PLATFORM GOALS
+--------------------------------------------------------------------------------
+
+  G1. Provide a curated, searchable game library with filtering by genre,
+      platform, rating, and popularity.
+
+  G2. Offer a robust user profile system with achievement tracking,
+      statistics, and gaming history.
+
+  G3. Enable real-time multiplayer matchmaking and session management.
+
+  G4. Host competitive tournaments with bracket management and prize pools.
+
+  G5. Build social features including friends lists, clans/guilds, chat,
+      and community forums.
+
+  G6. Integrate a secure in-game store for digital purchases and
+      microtransactions.
+
+  G7. Deliver responsive design for seamless use across desktop, tablet,
+      and mobile browsers.
+
+  G8. Ensure accessibility compliance (WCAG 2.1 AA) for all users.
+
+--------------------------------------------------------------------------------
+5. KEY FEATURES AT A GLANCE
+--------------------------------------------------------------------------------
+
+  • User Registration & Authentication (OAuth2, Email/Password, 2FA)
+  • Game Discovery Dashboard with personalised recommendations
+  • Player Profiles with XP, badges, rankings, and game history
+  • Multiplayer Lobby & Matchmaking System
+  • Tournament Bracket & Leaderboard Engine
+  • Live Streaming Integration (embeds & watch parties)
+  • Community Forums & Clan Management
+  • In-Platform Store with virtual currency
+  • Admin Dashboard for content moderation and analytics
+  • Notification System (in-app, email, push)
+
+--------------------------------------------------------------------------------
+6. TECHNOLOGY STACK (PROPOSED)
+--------------------------------------------------------------------------------
+
+  Front-End   : React.js (with TypeScript), Tailwind CSS, Redux
+  Back-End    : Node.js with Express.js / Python FastAPI (microservices)
+  Database    : PostgreSQL (relational data), Redis (caching & sessions)
+  Real-Time   : WebSockets (Socket.IO) for live chat and matchmaking
+  Storage     : AWS S3 for media assets
+  Auth        : JWT + OAuth2 (Google, Discord, Steam)
+  Hosting     : AWS / Vercel (CDN-enabled)
+  CI/CD       : GitHub Actions
+
+--------------------------------------------------------------------------------
+7. SUCCESS METRICS
+--------------------------------------------------------------------------------
+
+  • Monthly Active Users (MAU) – Target: 100,000 within 6 months of launch
+  • Average Session Duration – Target: ≥ 25 minutes
+  • Tournament Participation Rate – Target: ≥ 15% of registered users
+  • Store Conversion Rate – Target: ≥ 8% of active users
+  • Platform Uptime – Target: 99.9% SLA
+  • User Satisfaction Score – Target: ≥ 4.2 / 5.0 (post-session survey)
+
+--------------------------------------------------------------------------------
+8. PROJECT TIMELINE (HIGH-LEVEL)
+--------------------------------------------------------------------------------
+
+  Phase 1 – Discovery & Design       : Weeks 1–3
+  Phase 2 – Core Development         : Weeks 4–10
+  Phase 3 – Feature Integration      : Weeks 11–15
+  Phase 4 – Testing & QA             : Weeks 16–18
+  Phase 5 – Beta Launch              : Week 19
+  Phase 6 – Full Public Launch       : Week 22
+
+================================================================================
+                          END OF OVERVIEW DOCUMENT
+================================================================================
